@@ -1,0 +1,10 @@
+-Inicie um repositório com um arquivo chamado principal
+-inicie git flow
+-crie uma feature "nomes" crie o arquivo nomes.txt e coloque nomes dentro do arquivo e commite.
+- coloque mais 3 nomes, commite e finalize a feature
+-crie uma feature "animais", crie o arquivo animais.txt
+-faça 2 commits adicionando nomes de animais no arquivo e finalize a feature
+-crie um release chamado v1 e adicione um readme.md na pasta raiz
+-preencha o readme com o texto dessa tarefa
+-finalize a feature
+-suba para o github em um repositório publico
